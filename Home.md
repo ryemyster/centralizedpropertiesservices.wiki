@@ -1,4 +1,4 @@
-#Welcome to the Centralized Properties Services wiki!#
+#Welcome to the Centralized Properties Services WiKi!#
 
 ## The goal of this project is: ##
 To Create a Centralized Event-Driven customizable properties repository for any type of distributed application that can be embedded into any existing application stack as a service. (i.e. Properties as a Service)
