@@ -9,7 +9,7 @@ This thought stems from years of working in industry as a consultant  and seeing
 
 The sky is the limit on this but help with the UI and architecting the interfaces to be more dynamic and less code specific would be great.
 
-Currently this is a prototype for an idea to see if the community would be willing to help build this one out. 
+Currently this is a crude prototype (that is notably buggy)for an idea to see if the community would be willing to help build this one out. 
 
 ###The current integrated technologies are as follows###
 
@@ -18,6 +18,10 @@ Currently this is a prototype for an idea to see if the community would be willi
 
 ###To build and deploy###
 $> gradle jettyRun
+
+Homepage is at: `http://localhost:8080/PropertiesService-1.0/`
+
+Initial deployment requires the persistence type properties to be set so execute JAVA class `PropertiesServiceEndpointTest.java` and set the values to true for the desired type of persistence. 
 
 ###Current Architecture###
 Java/Spring Web Application 
