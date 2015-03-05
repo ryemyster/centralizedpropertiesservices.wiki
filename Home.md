@@ -9,7 +9,6 @@ This thought stems from years of working in industry as a consultant  and seeing
 
 The sky is the limit on this but help with the UI and architecting the interfaces to be more dynamic and less code specific would be great.
 
-### THIS PROJECT IS IN DEVELOPMENT ONLY AT THIS TIME###
 Currently this is a prototype for an idea to see if the community would be willing to help build this one out. 
 
 ###The current integrated technologies are as follows###
