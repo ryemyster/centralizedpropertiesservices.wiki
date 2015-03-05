@@ -17,7 +17,7 @@ Currently this is a prototype for an idea to see if the community would be willi
 2. [Apache Active-MQ](http://activemq.apache.org/)
 
 ###To build and deploy###
-$> gradle 
+$> gradle jettyRun
 
 ###Current Architecture###
 Java/Spring Web Application 
