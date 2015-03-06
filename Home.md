@@ -27,4 +27,9 @@ Initial deployment requires the persistence type properties to be set so execute
 Java/Spring Web Application 
 Angular JS Web Portal
 
+### 4. Angular.js Tutorial
+Tutorial: `https://docs.angularjs.org/tutorial/step_00`
 
+Skeleton for web project: `http://joshdmiller.github.io/ng-boilerplate/#/home`
+
+Example Angular App: https://github.com/angular-app/angular-app/`
